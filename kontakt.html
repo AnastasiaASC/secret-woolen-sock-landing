@@ -1,87 +1,44 @@
 <!DOCTYPE html>
-<html lang="de">
+
+<html class="licht" lang="ru">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Kontakt – Retcon Publish</title>
-<link href="https://fonts.googleapis.com/css2?family=Marck+Script&display=swap" rel="stylesheet">
-<style>
-body {
-    font-family: "Marck Script", cursive;
-    background: #e8f0ff;
-    padding: 30px;
-}
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Контакты — Retcon Publish</title>
+<meta content="Как связаться с командой RETCON PUBLISH." name="description"/>
 
-h1 {
-    text-align: center;
-    color: #0d1540;
-}
-
-form {
-    max-width: 500px;
-    margin: 0 auto;
-    background: white;
-    padding: 20px 30px;
-    border-radius: 16px;
-    box-shadow: 0 0 20px rgba(0,0,0,0.15);
-}
-
-label {
-    display: block;
-    margin-top: 15px;
-}
-
-input, textarea {
-    width: 100%;
-    padding: 10px;
-    margin-top: 5px;
-    border-radius: 8px;
-    border: 1px solid #aaa;
-    font-size: 18px;
-}
-
-button {
-    margin-top: 20px;
-    width: 100%;
-    padding: 12px;
-    background: #4f6bdc;
-    color: #fff;
-    font-size: 20px;
-    border: none;
-    border-radius: 10px;
-    cursor: pointer;
-}
-button:hover {
-    background: #3a53b5;
-}
-
-a.back {
-    display: block;
-    margin-top: 25px;
-    text-align: center;
-    color: #0d1540;
-    font-size: 20px;
-}
-</style>
+<link href="https://wintertale.retcon-publish.com/kontakt.html" rel="canonical"/>
+<meta content="website" property="og:type"/>
+<meta content="ru_RU" property="og:locale"/>
+<meta content="Контакты" property="og:title"/>
+<meta content="Как связаться с командой RETCON PUBLISH." property="og:description"/>
+<meta content="https://wintertale.retcon-publish.com/kontakt.html" property="og:url"/>
+<meta content="https://wintertale.retcon-publish.com/assets/winterbuehne/cover.webp" property="og:image"/>
+<link href="assets/winterbuehne/entwurf.css" rel="stylesheet"/>
+<link href="assets/winterbuehne/winterbuehne-neu.css" rel="stylesheet"/>
+<script defer="" src="assets/winterbuehne/winterbuehne-neu.js"></script>
 </head>
-
 <body>
-<h1>Отправьте Ваше сообщение команде RETCON</h1>
-
-<form action="mailto:info@retcon-publish.com" method="POST" enctype="text/plain">
-    <label>Ваше имя:</label>
-    <input type="text" name="Name" required>
-
-    <label>Ваш E-Mail:</label>
-    <input type="email" name="Email" required>
-
-    <label>Сообщение:</label>
-    <textarea name="Nachricht" rows="5" required></textarea>
-
-    <button type="submit">Отправить</button>
+<a class="skip" href="#main">К содержанию</a>
+<header class="winter-nav">
+<a class="retcon-logo" href="https://asc.retcon-publish.com/de"><img alt="RETCON PUBLISH" height="817" src="assets/winterbuehne/bilder/retcon-publish-freigegeben.png" width="1923"/></a>
+<nav aria-label="Разделы"><a href="index.html#winter-story">О книге</a><a href="index.html#author">Об авторе</a><a hidden="" href="news.html">Новости</a><a href="kontakt.html">Контакты</a></nav>
+<button aria-pressed="false" class="winter-button winter-plain page-motion-toggle" hidden="" type="button">Пауза анимации</button>
+</header>
+<main class="winter-card" id="main">
+<h1 class="section-title">Отправьте Ваше сообщение команде RETCON</h1>
+<form action="mailto:info@retcon-publish.com" enctype="text/plain" method="POST">
+<label for="name">Ваше имя:</label>
+<input autocomplete="name" id="name" name="Name" required="" type="text"/>
+<label for="email">Ваш E-Mail:</label>
+<input autocomplete="email" id="email" name="Email" required="" type="email"/>
+<label for="message">Сообщение:</label>
+<textarea id="message" name="Nachricht" required="" rows="5"></textarea>
+<button class="winter-button snow-button" type="submit">Отправить</button>
 </form>
-
-<a class="back" href="index.html">← Вернуться на страницу</a>
-
+<p><a href="mailto:info@retcon-publish.com">info@retcon-publish.com</a></p>
+<p><a href="index.html">Вернуться на страницу</a></p>
+</main>
+<footer class="site-footer"><a href="impressum.html" lang="de">Impressum</a><a href="datenschutz.html" lang="de">Datenschutz</a></footer>
 </body>
 </html>
