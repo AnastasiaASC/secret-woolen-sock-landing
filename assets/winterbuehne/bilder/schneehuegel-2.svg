@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 65" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="depth" x2=".12" y2="1">
+      <stop stop-color="#fff"/><stop offset=".46" stop-color="#fcfefe"/>
+      <stop offset=".75" stop-color="#edf6fa"/><stop offset="1" stop-color="#b6d2e3"/>
+    </linearGradient>
+    <radialGradient id="light" cx=".40" cy=".29" r=".61">
+      <stop stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="pearl" cx=".82" cy=".47" r=".34">
+      <stop stop-color="#f8f2f9" stop-opacity=".85"/><stop offset="1" stop-color="#f8f2f9" stop-opacity="0"/>
+    </radialGradient>
+    <path id="drift" d="M8 43C13 34 22 34 32 28C44 21 56 20 70 19C85 18 98 9 117 9C135 9 144 15 158 14C171 13 192 17 203 26C213 34 225 33 231 43C239 55 215 58 198 58C176 58 160 60 136 58C111 57 100 61 74 59C49 56 35 62 17 57C8 55 3 51 8 43Z"/>
+  </defs>
+  <use href="#drift" fill="url(#depth)"/>
+  <use href="#drift" fill="url(#light)"/>
+  <use href="#drift" fill="url(#pearl)"/>
+</svg>

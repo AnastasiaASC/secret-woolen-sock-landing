@@ -1,158 +1,55 @@
 <!DOCTYPE html>
-<html lang="de">
+
+<html class="licht" lang="ru">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Neuigkeiten & Blog – Retcon Publish</title>
-    <style>
-        body {
-            margin: 0;
-            padding: 0;
-           background: linear-gradient(
-    180deg,
-    #c9c6ff 0%,   
-    #dfe3ff 40%,  
-    #f4f7ff 100%  
-);
-            font-family: "Marck Script";
-            color: #0d1540;
-            font-size: 26px;
-            line-height: 1.6;
-        }
-
-        h1, h2, h3 {
-            color: #E94E1B;
-           
-
-        }
-
-        /* Hauptcontainer */
-        .container {
-            max-width: 900px;
-            margin: 40px auto;
-            padding: 30px;
-            background: linear-gradient(
-    180deg,
-    #0a0f3c 0%,      /* ← Nachtblau */
-    #dfe3ff 40%,
-    #f4f7ff 100%
-);
-
-            border-radius: 20px;
-            position: relative;
-            border: 15px solid transparent;
-            background-clip: padding-box;
-        }
-
-        /* Schneerand */
-        .container:before {
-            content: "";
-            position: absolute;
-            inset: -15px;
-            border-radius: 30px;
-           background: white; /* чистый снег */
-    
-    /* сильное снежное свечение */
-    box-shadow:
-        0 0 30px rgba(255,255,255,0.9),
-        0 0 60px rgba(255,255,255,0.7),
-        0 0 90px rgba(255,255,255,0.5);
-
-            z-index: -1;
-        }
-
-        /* Einzelne Beiträge in der Übersicht */
-        .post-preview {
-            background: rgba(255,255,255,0.65);
-            padding: 20px;
-            border-radius: 14px;
-            margin-bottom: 25px;
-            box-shadow: 0 0 12px rgba(0,0,0,0.15);
-        }
-
-        .post-preview h3 {
-            margin-top: 0;
-           
-
-        }
-
-        .post-preview p {
-            margin-bottom: 10px;
-           
-
-        }
-
-        .post-preview a {
-            color:#0d1540;
-            font-weight: bold;
-            text-decoration: underline;
-            
-
-        }
-
-        hr {
-            border: none;
-            border-top: 2px solid #E94E1B;
-            opacity: 0.4;
-            margin: 40px 0 20px 0;
-           
-
-        }
-    </style>
-
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Новостные финтифлюшки — Retcon Publish</title>
+<meta content="Новости книги «Тайна шерстяного носка. Зима» и заметки Василисы Сабашниковой." name="description"/>
+<meta content="noindex,nofollow" name="robots"/>
+<link href="https://wintertale.retcon-publish.com/news.html" rel="canonical"/>
+<meta content="website" property="og:type"/>
+<meta content="ru_RU" property="og:locale"/>
+<meta content="Новостные финтифлюшки" property="og:title"/>
+<meta content="Новости книги «Тайна шерстяного носка. Зима» и заметки Василисы Сабашниковой." property="og:description"/>
+<meta content="https://wintertale.retcon-publish.com/news.html" property="og:url"/>
+<meta content="https://wintertale.retcon-publish.com/assets/winterbuehne/cover.webp" property="og:image"/>
+<link href="assets/winterbuehne/entwurf.css" rel="stylesheet"/>
+<link href="assets/winterbuehne/winterbuehne-neu.css" rel="stylesheet"/>
+<script defer="" src="assets/winterbuehne/winterbuehne-neu.js"></script>
 </head>
 <body>
-
-<div class="container">
-
-    <h1>Новостные финтифлюшки</h1>
-
-    <hr>
-
-    <!-- ==========================
-         NEUESTE BEITRÄGE
-         ========================== -->
-    <h2>Свеженькое:</h2>
-
-    <!-- Post 1 -->
-    <div class="post-preview">
-        <h3>❄ “Идиот" не нужен?…❄</h3>
-
-        <a href="post1.html">Читать здесь →</a>
-    </div>
-
-    <!-- Post 2 (Platzhalter) -->
-    <div class="post-preview">
-        <h3>❄ Скоро и тут...❄</h3>
-        <a href="post2.html">Читать здесь →</a>
-    </div>
-
-  //  <!-- Post 3 (Platzhalter) -->
-   // <div class="post-preview">
-     //   <h3>❄ Скоро и здесь...</h3>
-      //  <a href="post3.html">Читать здесь →</a>
-  //  </div>
-
-    <hr>
-
-    <!-- ==========================
-         ARCHIV
-         ========================== -->
-    <h2>Старенькое</h2>
-
-    <h3>2025</h3>
-    <ul>
-        <li><a href="post1.html">Post 1 – Не нужен идиот?…</a></li>
-        <li><a href="post2.html">Post 2 – Пусто -выросла капуста!</a></li>
-        <li><a href="post3.html">Post 3 – На нет и суда нет!</a></li>
-    </ul>
-
-    <h3>2005</h3>
-    <ul>
-        <li><a href="#">Ультрастаренькое</a></li>
-    </ul>
-
+<a class="skip" href="#main">К содержанию</a>
+<header class="winter-nav">
+<a class="retcon-logo" href="https://asc.retcon-publish.com/de"><img alt="RETCON PUBLISH" height="817" src="assets/winterbuehne/bilder/retcon-publish-freigegeben.png" width="1923"/></a>
+<nav aria-label="Разделы"><a href="index.html#winter-story">О книге</a><a href="index.html#author">Об авторе</a><a hidden="" href="news.html">Новости</a><a href="kontakt.html">Контакты</a></nav>
+<button aria-pressed="false" class="winter-button winter-plain page-motion-toggle" hidden="" type="button">Пауза анимации</button>
+</header>
+<main class="winter-card" id="main">
+<h1 class="section-title">Новостные финтифлюшки</h1>
+<h2 class="section-title">Свеженькое:</h2>
+<div class="post-preview">
+<h3 class="section-title">❄ “Идиот" не нужен?…❄</h3>
+<a href="post1.html">Читать статью</a>
 </div>
-
+<div class="post-preview">
+<h3 class="section-title">❄ Скоро и тут...❄</h3>
+</div>
+<div class="post-preview">
+<h3 class="section-title">❄ Скоро и здесь...</h3>
+</div>
+<h2 class="section-title">Старенькое</h2>
+<h3 class="section-title">2025</h3>
+<ul>
+<li><a href="post1.html">Post 1 – Не нужен идиот?…</a></li>
+<li><span aria-disabled="true">Post 2 – Пусто -выросла капуста!</span></li>
+<li><span aria-disabled="true">Post 3 – На нет и суда нет!</span></li>
+</ul>
+<h3 class="section-title">2005</h3>
+<ul>
+<li><span>Ультрастаренькое</span></li>
+</ul>
+</main>
+<footer class="site-footer"><a href="impressum.html" lang="de">Impressum</a><a href="datenschutz.html" lang="de">Datenschutz</a></footer>
 </body>
 </html>
