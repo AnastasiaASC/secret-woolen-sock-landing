@@ -487,6 +487,14 @@
     .snow-button:hover::before { transform: none; }
     .snow-button::after { animation: none; opacity: 0; }
 }
+/* Mobile: keep label and icon inside the tapered cloud ends (desktop unchanged). */
+@media (max-width: 767.98px) {
+    .licht .snow-button {
+        max-width: 100%; min-height: 60px;
+        padding: 1.3rem 1.7rem 1rem;
+        overflow-wrap: normal; text-wrap: balance;
+    }
+}
 @media (forced-colors: active) {
     .licht .snow-button { color: ButtonText; border: 1px solid ButtonText; }
     .snow-button::before, .snow-button::after { content: none; }
